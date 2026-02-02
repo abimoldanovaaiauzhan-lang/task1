@@ -1,7 +1,4 @@
-a = int(input())
-b = int(input())
+name = input()
+job = input()
 
-if a > b:
-    print(a - b)
-else:
-    print(b - a)
+print(f"{name} — это отличный {job}!")
