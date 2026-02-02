@@ -1,5 +1,4 @@
-n = int(input("Введи число: "))
-s = 0
-for i in range(1, n + 1):
-    s += i
-print(s)
+while True:
+    text = input()
+    if text == "стоп":
+        break
