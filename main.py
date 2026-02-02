@@ -1,5 +1,2 @@
-word = input("Введите слово: ")
-if "а" in word:
-    print("Найдена")
-else: 
-    print("Не найдено")
+n = int(input("Введите число:"))
+print(f"Результат: {n*10:g}")
